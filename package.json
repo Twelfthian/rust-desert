@@ -1,0 +1,21 @@
+{
+  "name": "rust-desert",
+  "displayName": "rust_desert",
+  "description": "Caves of Qud UI Color Theme",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.115.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "rust_desert",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rust_desert-color-theme.json"
+      }
+    ]
+  }
+}
